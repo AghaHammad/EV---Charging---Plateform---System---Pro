@@ -41,7 +41,6 @@ const AuthLayout = () => {
               </p>
             </div>
 
-            {/* Car Image Card */}
             <div className="relative rounded-[32px] overflow-hidden border border-slate-800/30 group bg-[#0A101E] shadow-2xl shadow-blue-900/10">
               <img 
                 src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&q=80&w=1200&h=800" 

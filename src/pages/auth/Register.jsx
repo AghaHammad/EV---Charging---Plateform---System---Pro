@@ -20,15 +20,15 @@ const Register = () => {
   const validateName = (val) => {
     if (!val) return 'Name is required';
     
-    const re = /^[A-Z][a-z]*(\s[A-Z][a-z]*)*$/;
-    if (!re.test(val)) return 'Capitalize first letter, alphabets only';
+    const res = /^[A-Z][a-z]*(\s[A-Z][a-z]*)*$/;
+    if (!res.test(val)) return 'Capitalize first letter, alphabets only';
     return '';
   };
 
   const validateEmail = (val) => {
-    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const res = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!val) return 'Email is required';
-    if (!re.test(val)) return 'Invalid email format';
+    if (!res.test(val)) return 'Invalid email format';
     return '';
   };
 

@@ -15,9 +15,9 @@ const Login = () => {
   const [errors, setErrors] = useState({});
 
   const validateEmail = (val) => {
-    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const res = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!val) return 'Email is required';
-    if (!re.test(val)) return 'Invalid email format';
+    if (!res.test(val)) return 'Invalid email format';
     return '';
   };
 
